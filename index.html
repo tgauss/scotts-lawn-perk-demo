@@ -3,12 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hudsonville x Perk: Building a Real Loyalty Program</title>
+  <title>Scotts x Perk: Building a Real Lawn Loyalty Program</title>
 
-  <!-- Google Fonts - Bebas Neue -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  <!-- Adobe TypeKit Fonts - Scotts Official -->
+  <link rel="stylesheet" href="https://use.typekit.net/dnv5ovg.css">
 
   <style>
     /* Lesley Script Font */
@@ -20,16 +18,16 @@
       font-display: swap;
     }
 
-    /* CSS Variables - Hudsonville Design System */
+    /* CSS Variables - Scotts Design System */
     :root {
       /* Typography */
-      --font-heading: 'Bebas Neue', sans-serif;
-      --font-script: 'Lesley', cursive;
-      --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-heading: 'acumin-pro', sans-serif;
+      --font-script: 'acumin-pro', sans-serif;
+      --font-body: 'sofia-pro', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       --font-mono: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, 'Courier New', monospace;
 
       /* Colors */
-      --color-primary: #102250;
+      --color-primary: #028733;
       --color-secondary: #4495d2;
       --color-white: #ffffff;
       --color-black: #000000;
@@ -102,6 +100,8 @@
       text-transform: none;
       letter-spacing: 0;
       font-style: normal;
+      font-weight: 700;
+      color: #028733;
     }
 
     /* Layout */
@@ -834,7 +834,7 @@
   <!-- Header -->
   <header>
     <div class="container">
-      <img src="assets/logos/hudsonville-logo-white.svg" alt="Hudsonville Ice Cream" class="logo">
+      <img src="assets/logos/scotts-logo-white.png" alt="Scotts Lawn Care" class="logo">
       <nav>
         <a href="#how-it-works">How It Works</a>
         <a href="#data">The Data</a>
@@ -846,57 +846,56 @@
   </header>
 
   <!-- Hero -->
-  <section class="hero" style="background: linear-gradient(135deg, #102250 0%, #1a3a6b 50%, #4495d2 100%); position: relative; overflow: hidden;">
-    <!-- Decorative Background Elements -->
-    <div style="position: absolute; top: -50px; right: -50px; width: 300px; height: 300px; border-radius: 50%; background: rgba(68, 149, 210, 0.1); filter: blur(60px);"></div>
-    <div style="position: absolute; bottom: -100px; left: -100px; width: 400px; height: 400px; border-radius: 50%; background: rgba(255, 255, 255, 0.05); filter: blur(80px);"></div>
+  <section class="hero" style="background: url('assets/hero-lawn-background.jpg') center center / cover no-repeat; position: relative; overflow: hidden; min-height: 700px;">
+    <!-- Dark overlay for text readability -->
+    <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(135deg, rgba(1, 77, 32, 0.85) 0%, rgba(2, 135, 51, 0.75) 50%, rgba(16, 163, 78, 0.65) 100%); z-index: 0;"></div>
 
     <div class="container" style="position: relative; z-index: 1;">
       <div style="text-align: center; max-width: 900px; margin: 0 auto;">
-        <div style="display: inline-block; padding: 8px 20px; background: rgba(68, 149, 210, 0.2); border-radius: 100px; border: 1px solid rgba(68, 149, 210, 0.4); margin-bottom: var(--space-medium);">
-          <span style="font-family: var(--font-heading); font-size: 14px; letter-spacing: 1.5px; color: #4495d2;">⚡ RECEIPT-DRIVEN LOYALTY REIMAGINED</span>
+        <div style="display: inline-block; padding: 8px 20px; background: rgba(255, 255, 255, 0.95); border-radius: 100px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-bottom: var(--space-medium);">
+          <span style="font-family: var(--font-heading); font-size: 14px; letter-spacing: 1.5px; color: #028733; font-weight: 600;">⚡ RECEIPT-DRIVEN LOYALTY REIMAGINED</span>
         </div>
 
         <h1 style="font-size: 64px; line-height: 1.1; margin-bottom: var(--space-medium); color: var(--color-white);">
-          EVERY <span class="script-accent" style="color: #4495d2; font-size: 72px;">Scoop</span><br>
-          EVERY STORE<br>
+          EVERY <span class="script-accent" style="color: #ffffff; font-size: 72px; text-shadow: 0 2px 10px rgba(16, 163, 78, 0.5);">Lawn</span><br>
+          EVERY RETAILER<br>
           EVERY INSIGHT
         </h1>
 
         <p class="lead" style="font-size: 22px; line-height: 1.6; margin-bottom: var(--space-large); color: rgba(255,255,255,0.95); max-width: 700px; margin-left: auto; margin-right: auto;">
-          Hudsonville fans buy your ice cream everywhere—<strong style="color: #4495d2;">Kroger, Meijer, Target, local grocers.</strong>
-          Perk captures <em>every purchase</em>, turns receipts into rich data, and transforms casual fans into your most valuable loyalty community.
+          Scotts customers buy your products everywhere—<strong style="color: #ffffff;">Home Depot, Lowe's, Ace Hardware, local garden centers.</strong>
+          Perk captures <em>every purchase</em>, turns receipts into rich data, and transforms casual buyers into your most valuable loyalty community.
         </p>
 
         <div style="display: flex; gap: var(--space-medium); justify-content: center; flex-wrap: wrap; margin-bottom: var(--space-xl);">
-          <a href="#contact" class="btn" style="font-size: 18px; padding: 16px 40px; background: #4495d2; color: var(--color-white); box-shadow: 0 4px 20px rgba(68, 149, 210, 0.4);">Let's Build This Together</a>
-          <a href="#how-it-works" style="font-size: 18px; padding: 16px 40px; border-radius: 100px; border: 2px solid rgba(255,255,255,0.3); color: var(--color-white); text-decoration: none; font-family: var(--font-heading); text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease; display: inline-block; background: rgba(255,255,255,0.05);">See How It Works →</a>
+          <a href="#contact" class="btn" style="font-size: 18px; padding: 16px 40px; background: #ffffff; color: #028733; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); font-weight: 600;">Let's Build This Together</a>
+          <a href="#how-it-works" style="font-size: 18px; padding: 16px 40px; border-radius: 100px; border: 2px solid rgba(255,255,255,0.9); color: var(--color-white); text-decoration: none; font-family: var(--font-heading); text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease; display: inline-block; background: rgba(255,255,255,0.1);">See How It Works →</a>
         </div>
 
         <!-- Enhanced Stats Grid -->
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-medium); margin-top: var(--space-xl);">
-          <div style="background: rgba(255,255,255,0.1); padding: var(--space-large); border-radius: 12px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
-            <div style="font-family: var(--font-heading); font-size: 48px; color: #4495d2; margin-bottom: var(--space-xs); letter-spacing: 1px;">100%</div>
-            <div style="font-size: 14px; color: rgba(255,255,255,0.9); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Omnichannel Coverage</div>
-            <div style="font-size: 13px; color: rgba(255,255,255,0.7); margin-top: 4px;">Every retailer, every channel</div>
+          <div style="background: rgba(255,255,255,0.95); padding: var(--space-large); border-radius: 12px; backdrop-filter: blur(10px); box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+            <div style="font-family: var(--font-heading); font-size: 48px; color: #028733; margin-bottom: var(--space-xs); letter-spacing: 1px;">100%</div>
+            <div style="font-size: 14px; color: #000000; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Omnichannel Tracking</div>
+            <div style="font-size: 13px; color: #666666; margin-top: 4px;">Every retailer, every channel</div>
           </div>
 
-          <div style="background: rgba(255,255,255,0.1); padding: var(--space-large); border-radius: 12px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
-            <div style="font-family: var(--font-heading); font-size: 48px; color: #4495d2; margin-bottom: var(--space-xs); letter-spacing: 1px;">$1.6M+</div>
-            <div style="font-size: 14px; color: rgba(255,255,255,0.9); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Proven Revenue Impact</div>
-            <div style="font-size: 13px; color: rgba(255,255,255,0.7); margin-top: 4px;">M&M'S Fun Club results</div>
+          <div style="background: rgba(255,255,255,0.95); padding: var(--space-large); border-radius: 12px; backdrop-filter: blur(10px); box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+            <div style="font-family: var(--font-heading); font-size: 48px; color: #028733; margin-bottom: var(--space-xs); letter-spacing: 1px;">1,700+</div>
+            <div style="font-size: 14px; color: #000000; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Retailers Tracked</div>
+            <div style="font-size: 13px; color: #666666; margin-top: 4px;">From big box to local</div>
           </div>
 
-          <div style="background: rgba(255,255,255,0.1); padding: var(--space-large); border-radius: 12px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
-            <div style="font-family: var(--font-heading); font-size: 48px; color: #4495d2; margin-bottom: var(--space-xs); letter-spacing: 1px;">SKU</div>
-            <div style="font-size: 14px; color: rgba(255,255,255,0.9); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Line-Item Intelligence</div>
-            <div style="font-size: 13px; color: rgba(255,255,255,0.7); margin-top: 4px;">Every product, every basket</div>
+          <div style="background: rgba(255,255,255,0.95); padding: var(--space-large); border-radius: 12px; backdrop-filter: blur(10px); box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+            <div style="font-family: var(--font-heading); font-size: 48px; color: #028733; margin-bottom: var(--space-xs); letter-spacing: 1px;">SKU</div>
+            <div style="font-size: 14px; color: #000000; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Product Intelligence</div>
+            <div style="font-size: 13px; color: #666666; margin-top: 4px;">Every product, every basket</div>
           </div>
 
-          <div style="background: rgba(255,255,255,0.1); padding: var(--space-large); border-radius: 12px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
-            <div style="font-family: var(--font-heading); font-size: 48px; color: #4495d2; margin-bottom: var(--space-xs); letter-spacing: 1px;">2.8s</div>
-            <div style="font-size: 14px; color: rgba(255,255,255,0.9); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">OCR Processing Speed</div>
-            <div style="font-size: 13px; color: rgba(255,255,255,0.7); margin-top: 4px;">Receipt to insights instantly</div>
+          <div style="background: rgba(255,255,255,0.95); padding: var(--space-large); border-radius: 12px; backdrop-filter: blur(10px); box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+            <div style="font-family: var(--font-heading); font-size: 48px; color: #028733; margin-bottom: var(--space-xs); letter-spacing: 1px;">2.8s</div>
+            <div style="font-size: 14px; color: #000000; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">OCR Processing Speed</div>
+            <div style="font-size: 13px; color: #666666; margin-top: 4px;">Receipt to insights instantly</div>
           </div>
         </div>
       </div>
@@ -907,27 +906,27 @@
   <section class="bg-white">
     <div class="container">
       <div class="section-header text-center">
-        <h2>WHY THIS MATTERS FOR <span class="script-accent">Hudsonville</span></h2>
-        <p>Finally see and reward the purchases happening at Kroger, Meijer, Walmart, Jewel-Osco, Hy-Vee, and beyond.</p>
+        <h2>WHY THIS MATTERS FOR <span class="script-accent">Scotts</span></h2>
+        <p>Finally see and reward the purchases happening at Home Depot, Lowe's, Ace Hardware, Tractor Supply, and beyond.</p>
       </div>
 
       <div class="grid-3">
         <div class="card">
-          <span class="icon icon-large">🗺️</span>
-          <h3>Know Where They Shop</h3>
-          <p>See which retailers drive the most volume, track approval rates by store, and identify white-space opportunities in your distribution.</p>
+          <span class="icon icon-large">🏪</span>
+          <h3>Track Where They Shop</h3>
+          <p>See which retailers drive the most volume, identify cross-shopping patterns, and discover white-space opportunities in your distribution network.</p>
         </div>
 
         <div class="card">
-          <span class="icon icon-large">🍦</span>
-          <h3>Understand What They Buy</h3>
-          <p>Track which flavors, pack sizes, and formats win by region. See full-basket context—what else they're buying alongside your products.</p>
+          <span class="icon icon-large">🌱</span>
+          <h3>Understand The Complete Lawn Journey</h3>
+          <p>Track which products, formulations, and pack sizes win by region. See full-basket context—fertilizer, seed, tools, competitors—all in one view.</p>
         </div>
 
         <div class="card">
           <span class="icon icon-large">📈</span>
-          <h3>Prove Program Lift</h3>
-          <p>Connect engagement to purchase behavior. See if a quiz, content view, or challenge actually drives a receipt within 7 days.</p>
+          <h3>Prove Program ROI</h3>
+          <p>Connect engagement to purchase behavior. See if a lawn quiz, seasonal content, or challenge actually drives a receipt within 7 days.</p>
         </div>
       </div>
     </div>
@@ -945,19 +944,19 @@
         <div class="step">
           <div class="step-icon">📸</div>
           <h3>SNAP</h3>
-          <p>Fans upload a photo of any retailer receipt (or we automatically ingest e-commerce orders from Shopify, BigCommerce, etc.).</p>
+          <p>Homeowners upload a photo of any retailer receipt (or we automatically ingest e-commerce orders from Scotts.com, Amazon, and other platforms).</p>
         </div>
 
         <div class="step">
           <div class="step-icon">🔍</div>
           <h3>SCAN</h3>
-          <p>Our OCR engine extracts line-level data—name, quantity, price—and identifies eligible Hudsonville items with anti-fraud protection.</p>
+          <p>Our OCR engine extracts line-level data—product name, SKU, quantity, price—and identifies eligible Scotts products with anti-fraud protection.</p>
         </div>
 
         <div class="step">
           <div class="step-icon">🔄</div>
           <h3>SYNC</h3>
-          <p>Data flows to your CRM/ESP/CDP. Members earn points, unlock rewards, and see personalized challenges at their next login.</p>
+          <p>Data flows to your CRM/ESP/CDP. Members earn points, unlock rewards, and see personalized seasonal challenges at their next login.</p>
         </div>
       </div>
     </div>
@@ -1201,22 +1200,22 @@
               <div style="background: rgba(255,255,255,0.1); padding: var(--space-small); border-radius: 6px; backdrop-filter: blur(10px);">
                 <div style="font-size: 24px; margin-bottom: 4px;">🔄</div>
                 <strong style="font-size: 13px; display: block; margin-bottom: 4px;">Brand Loyalty</strong>
-                <span style="font-size: 12px; opacity: 0.9;">Hudsonville vs. competitors in the same cart</span>
+                <span style="font-size: 12px; opacity: 0.9;">Scotts vs. competitors in the same cart</span>
               </div>
               <div style="background: rgba(255,255,255,0.1); padding: var(--space-small); border-radius: 6px; backdrop-filter: blur(10px);">
                 <div style="font-size: 24px; margin-bottom: 4px;">📅</div>
                 <strong style="font-size: 13px; display: block; margin-bottom: 4px;">Seasonality</strong>
-                <span style="font-size: 12px; opacity: 0.9;">Spikes during summer & promotions</span>
+                <span style="font-size: 12px; opacity: 0.9;">Spikes during Spring/Fall seasons</span>
               </div>
               <div style="background: rgba(255,255,255,0.1); padding: var(--space-small); border-radius: 6px; backdrop-filter: blur(10px);">
                 <div style="font-size: 24px; margin-bottom: 4px;">🛒</div>
                 <strong style="font-size: 13px; display: block; margin-bottom: 4px;">Basket Trends</strong>
-                <span style="font-size: 12px; opacity: 0.9;">Which products pair with ice cream</span>
+                <span style="font-size: 12px; opacity: 0.9;">Which products pair with lawn care</span>
               </div>
               <div style="background: rgba(255,255,255,0.1); padding: var(--space-small); border-radius: 6px; backdrop-filter: blur(10px);">
                 <div style="font-size: 24px; margin-bottom: 4px;">🏪</div>
                 <strong style="font-size: 13px; display: block; margin-bottom: 4px;">Cross-Retailer</strong>
-                <span style="font-size: 12px; opacity: 0.9;">Kroger, Target, Walmart, or local stores</span>
+                <span style="font-size: 12px; opacity: 0.9;">Home Depot, Lowe's, Ace, or local stores</span>
               </div>
               <div style="background: rgba(255,255,255,0.1); padding: var(--space-small); border-radius: 6px; backdrop-filter: blur(10px);">
                 <div style="font-size: 24px; margin-bottom: 4px;">💎</div>
@@ -1239,11 +1238,11 @@
   </section>
 
   <!-- Customer Profile Section -->
-  <section style="background: #4495d2; padding: var(--space-xl) 0;">
+  <section style="background: #ffffff; padding: var(--space-xl) 0;">
     <div class="container">
       <div class="section-header text-center">
-        <h2 style="color: #102250;">GET THE <span class="script-accent" style="color: var(--color-white);">Scoop</span> ON YOUR CUSTOMERS</h2>
-        <p style="color: var(--color-white); font-size: 18px;">See the complete picture: engagement, purchases, preferences, and lifetime value</p>
+        <h2 style="color: #000000;">GET THE <span class="script-accent" style="color: #028733;">Full Picture</span> ON YOUR CUSTOMERS</h2>
+        <p style="color: #333333; font-size: 18px;">See the complete picture: engagement, purchases, preferences, and lifetime value</p>
       </div>
 
       <div style="background: var(--color-white); border-radius: 12px; box-shadow: var(--shadow-natural); overflow: hidden;">
@@ -1813,43 +1812,43 @@
   <span class="json-key">"receipt_items"</span>: [
     {
       <span class="json-key">"line_id"</span>: <span class="json-number">70077001</span>,
-      <span class="json-key">"name"</span>: <span class="json-string">"Hudsonville Ice Cream 48oz Vanilla Bean"</span>,
-      <span class="json-key">"sku"</span>: <span class="json-string">"7284500123"</span>,
-      <span class="json-key">"price"</span>: <span class="json-number">4.99</span>,
-      <span class="json-key">"quantity"</span>: <span class="json-number">2</span>,
-      <span class="json-key">"line_total"</span>: <span class="json-number">9.98</span>,
+      <span class="json-key">"name"</span>: <span class="json-string">"Scotts Turf Builder WinterGuard Fall Lawn Food 15M"</span>,
+      <span class="json-key">"sku"</span>: <span class="json-string">"23005"</span>,
+      <span class="json-key">"price"</span>: <span class="json-number">42.99</span>,
+      <span class="json-key">"quantity"</span>: <span class="json-number">1</span>,
+      <span class="json-key">"line_total"</span>: <span class="json-number">42.99</span>,
       <span class="json-key">"eligible"</span>: <span class="json-boolean">true</span>,
-      <span class="json-key">"points_awarded"</span>: <span class="json-number">80</span>,
-      <span class="json-key">"product_match"</span>: <span class="json-string">"Vanilla Bean 48oz Pint"</span>
+      <span class="json-key">"points_awarded"</span>: <span class="json-number">430</span>,
+      <span class="json-key">"product_match"</span>: <span class="json-string">"Turf Builder WinterGuard 15000 sq ft"</span>
     },
     {
       <span class="json-key">"line_id"</span>: <span class="json-number">70077002</span>,
-      <span class="json-key">"name"</span>: <span class="json-string">"Hudsonville Ice Cream 48oz Cookie Dough"</span>,
-      <span class="json-key">"sku"</span>: <span class="json-string">"7284500456"</span>,
-      <span class="json-key">"price"</span>: <span class="json-number">4.99</span>,
+      <span class="json-key">"name"</span>: <span class="json-string">"Scotts EZ Seed Dog Spot Repair 10lb"</span>,
+      <span class="json-key">"sku"</span>: <span class="json-string">"17530"</span>,
+      <span class="json-key">"price"</span>: <span class="json-number">19.49</span>,
       <span class="json-key">"quantity"</span>: <span class="json-number">1</span>,
-      <span class="json-key">"line_total"</span>: <span class="json-number">4.99</span>,
+      <span class="json-key">"line_total"</span>: <span class="json-number">19.49</span>,
       <span class="json-key">"eligible"</span>: <span class="json-boolean">true</span>,
-      <span class="json-key">"points_awarded"</span>: <span class="json-number">40</span>,
-      <span class="json-key">"product_match"</span>: <span class="json-string">"Cookie Dough 48oz Pint"</span>
+      <span class="json-key">"points_awarded"</span>: <span class="json-number">195</span>,
+      <span class="json-key">"product_match"</span>: <span class="json-string">"EZ Seed Dog Spot Repair"</span>
     },
     {
       <span class="json-key">"line_id"</span>: <span class="json-number">70077003</span>,
-      <span class="json-key">"name"</span>: <span class="json-string">"Sparkling Water 12pk"</span>,
-      <span class="json-key">"sku"</span>: <span class="json-string">"85657900233"</span>,
-      <span class="json-key">"price"</span>: <span class="json-number">5.99</span>,
+      <span class="json-key">"name"</span>: <span class="json-string">"Miracle-Gro All Purpose Plant Food"</span>,
+      <span class="json-key">"sku"</span>: <span class="json-string">"1001502"</span>,
+      <span class="json-key">"price"</span>: <span class="json-number">28.99</span>,
       <span class="json-key">"quantity"</span>: <span class="json-number">1</span>,
-      <span class="json-key">"line_total"</span>: <span class="json-number">5.99</span>,
+      <span class="json-key">"line_total"</span>: <span class="json-number">28.99</span>,
       <span class="json-key">"eligible"</span>: <span class="json-boolean">false</span>,
       <span class="json-key">"points_awarded"</span>: <span class="json-number">0</span>
     },
     {
       <span class="json-key">"line_id"</span>: <span class="json-number">70077004</span>,
-      <span class="json-key">"name"</span>: <span class="json-string">"Paper Towels 6pk"</span>,
-      <span class="json-key">"sku"</span>: <span class="json-string">"3700089511"</span>,
-      <span class="json-key">"price"</span>: <span class="json-number">8.49</span>,
-      <span class="json-key">"quantity"</span>: <span class="json-number">1</span>,
-      <span class="json-key">"line_total"</span>: <span class="json-number">8.49</span>,
+      <span class="json-key">"name"</span>: <span class="json-string">"Black Mulch 2 Cu Ft"</span>,
+      <span class="json-key">"sku"</span>: <span class="json-string">"44765500"</span>,
+      <span class="json-key">"price"</span>: <span class="json-number">3.99</span>,
+      <span class="json-key">"quantity"</span>: <span class="json-number">3</span>,
+      <span class="json-key">"line_total"</span>: <span class="json-number">11.97</span>,
       <span class="json-key">"eligible"</span>: <span class="json-boolean">false</span>,
       <span class="json-key">"points_awarded"</span>: <span class="json-number">0</span>
     }
@@ -1935,30 +1934,30 @@
   <span class="json-key">"rewards_catalog"</span>: [
     {
       <span class="json-key">"reward_id"</span>: <span class="json-number">301</span>,
-      <span class="json-key">"name"</span>: <span class="json-string">"Free Pint Coupon"</span>,
-      <span class="json-key">"description"</span>: <span class="json-string">"One free pint of any Hudsonville flavor"</span>,
-      <span class="json-key">"threshold_points"</span>: <span class="json-number">2000</span>,
+      <span class="json-key">"name"</span>: <span class="json-string">"$5 Off Scotts Product"</span>,
+      <span class="json-key">"description"</span>: <span class="json-string">"$5 discount on any Scotts lawn care product"</span>,
+      <span class="json-key">"threshold_points"</span>: <span class="json-number">500</span>,
       <span class="json-key">"status"</span>: <span class="json-string">"active"</span>,
       <span class="json-key">"redemption_type"</span>: <span class="json-string">"coupon_code"</span>,
-      <span class="json-key">"total_redeemed"</span>: <span class="json-number">487</span>
+      <span class="json-key">"total_redeemed"</span>: <span class="json-number">1847</span>
     },
     {
       <span class="json-key">"reward_id"</span>: <span class="json-number">302</span>,
-      <span class="json-key">"name"</span>: <span class="json-string">"$5 Off Next Purchase"</span>,
-      <span class="json-key">"description"</span>: <span class="json-string">"$5 discount on any Hudsonville purchase"</span>,
+      <span class="json-key">"name"</span>: <span class="json-string">"Free EdgeGuard Spreader"</span>,
+      <span class="json-key">"description"</span>: <span class="json-string">"Free EdgeGuard Mini spreader with your next purchase"</span>,
       <span class="json-key">"threshold_points"</span>: <span class="json-number">2500</span>,
       <span class="json-key">"status"</span>: <span class="json-string">"active"</span>,
-      <span class="json-key">"redemption_type"</span>: <span class="json-string">"discount_code"</span>,
-      <span class="json-key">"total_redeemed"</span>: <span class="json-number">312</span>
+      <span class="json-key">"redemption_type"</span>: <span class="json-string">"product_coupon"</span>,
+      <span class="json-key">"total_redeemed"</span>: <span class="json-number">412</span>
     },
     {
       <span class="json-key">"reward_id"</span>: <span class="json-number">303</span>,
-      <span class="json-key">"name"</span>: <span class="json-string">"Limited Edition T-Shirt"</span>,
-      <span class="json-key">"description"</span>: <span class="json-string">"Exclusive Hudsonville fan t-shirt"</span>,
+      <span class="json-key">"name"</span>: <span class="json-string">"Premium Lawn Care Kit"</span>,
+      <span class="json-key">"description"</span>: <span class="json-string">"Exclusive Scotts lawn care toolkit with gloves and guide"</span>,
       <span class="json-key">"threshold_points"</span>: <span class="json-number">5000</span>,
       <span class="json-key">"status"</span>: <span class="json-string">"active"</span>,
       <span class="json-key">"redemption_type"</span>: <span class="json-string">"physical_item"</span>,
-      <span class="json-key">"total_redeemed"</span>: <span class="json-number">89</span>
+      <span class="json-key">"total_redeemed"</span>: <span class="json-number">156</span>
     }
   ]
 }</code></pre>
@@ -1973,7 +1972,7 @@
   <section id="insights" class="bg-navy">
     <div class="container">
       <div class="section-header text-center">
-        <h2>WHAT <span class="script-accent" style="color: var(--color-secondary);">Hudsonville</span> WILL LEARN</h2>
+        <h2>WHAT <span class="script-accent" style="color: var(--color-secondary);">Scotts</span> WILL LEARN</h2>
         <p>Decision-ready insights that drive growth</p>
       </div>
 
@@ -2006,7 +2005,7 @@
           <div class="feature-icon-box">🛒</div>
           <div class="feature-content">
             <h4>What They Buy</h4>
-            <p>Eligible items vs. full basket context, units and price by flavor/size, cross-sell patterns.</p>
+            <p>Eligible items vs. full basket context, units and price by product/formulation, cross-sell patterns with tools and outdoor living.</p>
           </div>
         </div>
 
@@ -2014,7 +2013,7 @@
           <div class="feature-icon-box">💰</div>
           <div class="feature-content">
             <h4>Program Value</h4>
-            <p>Eligible spend (dollars attributed to Hudsonville), AOV on your products, incremental unit movement.</p>
+            <p>Eligible spend (dollars attributed to Scotts), AOV on your products, incremental unit movement, seasonal purchase patterns.</p>
           </div>
         </div>
 
@@ -2034,52 +2033,52 @@
     <div class="container">
       <div class="section-header text-center">
         <h2>ACTIVATION PLAYBOOK</h2>
-        <p>Campaign ideas made for Hudsonville's audience</p>
+        <p>Campaign ideas made for Scotts homeowner audience</p>
       </div>
 
       <div class="grid-2">
         <div class="card">
           <span class="icon">🎯</span>
-          <h3>Flavor Bingo: "Try Them All"</h3>
-          <p><strong>Mechanic:</strong> A 5×5 Bingo card of Hudsonville flavors and formats. Each verified purchase stamps a square. Complete rows or blackout to unlock badges, instant-win coupons, or sweepstakes entries.</p>
-          <p><strong>Data Outcome:</strong> SKU trial map by region/retailer, cross-sell patterns, incremental unit lift.</p>
+          <h3>"Complete Your Lawn" Challenge</h3>
+          <p><strong>Mechanic:</strong> Submit receipts showing fertilizer + seed + weed control purchases. Each category stamps progress. Complete all three to unlock bonus points, free spreader, or sweepstakes entries.</p>
+          <p><strong>Data Outcome:</strong> Cross-category purchase lift, basket size increase, seasonal purchase timing, retailer channel preference.</p>
         </div>
 
         <div class="card">
           <span class="icon">📝</span>
-          <h3>Post-Purchase Quiz</h3>
-          <p><strong>Trigger:</strong> Receipt shows <em>Waffle Cone Sundae 4ct</em>? Unlock a 3-question "Why you chose this?" quiz at next login.</p>
-          <p><strong>Mechanic:</strong> Right-after-purchase micro-survey (taste, format, occasion) that reinforces brand storytelling.</p>
-          <p><strong>Data Outcome:</strong> Attribute reasons-to-buy to specific SKUs, test messaging, power next-best-offer targeting.</p>
+          <h3>Lawn Care IQ Quiz</h3>
+          <p><strong>Trigger:</strong> Receipt shows any Scotts product. Unlock a "What's Your Lawn Type?" quiz at next login.</p>
+          <p><strong>Mechanic:</strong> Post-purchase micro-survey (grass type, lawn size, challenges, goals) that reinforces expert positioning and delivers personalized recommendations.</p>
+          <p><strong>Data Outcome:</strong> Zero-party data collection, lawn profile building, product recommendation accuracy, customer segmentation by lawn needs.</p>
         </div>
 
         <div class="card">
           <span class="icon">🌱</span>
-          <h3>Dairy-Free Discovery Path</h3>
-          <p><strong>Trigger:</strong> Receipt shows any Hudsonville Dairy-Free pint.</p>
-          <p><strong>Mechanic:</strong> Guided tasting journey (3 content cards + quiz), bonus points for trying a second dairy-free SKU within 30 days, optional UGC photo prompt.</p>
-          <p><strong>Outcome:</strong> Trial sequencing across dairy-free line, content effectiveness on repeat rate.</p>
+          <h3>Dog Owner Discovery Path</h3>
+          <p><strong>Trigger:</strong> Receipt shows EZ Seed Dog Spot Repair product.</p>
+          <p><strong>Mechanic:</strong> Guided pet-safe lawn care journey (3 content cards + quiz), bonus points for trying additional pet-friendly products within 30 days, optional before/after photo prompt.</p>
+          <p><strong>Outcome:</strong> Niche segment identification, trial sequencing across pet-safe product line, content effectiveness on repeat purchase rate.</p>
         </div>
 
         <div class="card">
           <span class="icon">🏬</span>
           <h3>Retailer Missions</h3>
-          <p><strong>Mechanic:</strong> "Shop at two of your usual stores this month for double points" or "Jewel-Osco Week: extra points on novelties."</p>
-          <p><strong>Outcome:</strong> Retailer distribution insights, lift windows, localized promo performance.</p>
+          <p><strong>Mechanic:</strong> "Shop Home Depot 3x this season for double points" or "Ace Hardware Spring Week: extra points on fertilizer purchases."</p>
+          <p><strong>Outcome:</strong> Retailer partnership data, channel preference mapping, lift windows, localized promo performance by region.</p>
         </div>
 
         <div class="card">
           <span class="icon">🍂</span>
-          <h3>Seasonal Push: "Fall Flavors Passport"</h3>
-          <p><strong>Mechanic:</strong> Limited-time badge + instant-win coupons for seasonal SKUs. Bonus for sharing a recipe card.</p>
-          <p><strong>Outcome:</strong> Seasonal velocity tracking, content-to-purchase linkage proof.</p>
+          <h3>Seasonal Push: "Spring Green-Up Challenge"</h3>
+          <p><strong>Mechanic:</strong> Submit receipts March-May showing spring lawn prep products. Limited-time badge + instant-win coupons. Sweepstakes entry for complete lawn makeover.</p>
+          <p><strong>Outcome:</strong> Seasonal demand forecasting, early-season engagement lift, content-to-purchase linkage proof, optimal timing windows.</p>
         </div>
 
         <div class="card">
           <span class="icon">📸</span>
-          <h3>UGC Moments: "Sundae Sunday"</h3>
-          <p><strong>Mechanic:</strong> Photo submissions of at-home sundae creations. Admin-picked mini-contest winners.</p>
-          <p><strong>Outcome:</strong> Rights-cleared marketing assets and social proof, engagement expansion beyond purchase events.</p>
+          <h3>UGC Moments: "Lawn Transformation Tuesday"</h3>
+          <p><strong>Mechanic:</strong> Before/after photo submissions of lawn transformations using Scotts products. Admin-picked monthly contest winners featured on social.</p>
+          <p><strong>Outcome:</strong> Visual proof of product efficacy, rights-cleared marketing assets, social amplification, engagement expansion beyond purchase events.</p>
         </div>
       </div>
     </div>
@@ -2090,33 +2089,33 @@
     <div class="container">
       <div class="section-header text-center">
         <h2>REWARD EVERY <span class="script-accent">Real</span> PURCHASE</h2>
-        <p>From classic pints to limited editions—track and reward them all</p>
+        <p>From fertilizers to grass seed to specialty solutions—track and reward them all</p>
       </div>
 
       <div class="grid-3">
         <div class="card text-center">
-          <img src="assets/products/ice-cream-mackinac-island-fudge.png" alt="Classic Ice Cream" style="width: 100%; max-width: 200px; margin: 0 auto var(--space-small);">
-          <h3>Classic Pints</h3>
-          <p>Track purchases of beloved flavors across all retailers</p>
+          <img src="assets/products/ez-seed-patch-repair.jpg" alt="EZ Seed Patch & Repair" style="width: 100%; max-width: 200px; margin: 0 auto var(--space-small);">
+          <h3>Premium Grass Seed</h3>
+          <p>Track purchases of EZ Seed technology across all retailers</p>
         </div>
 
         <div class="card text-center">
-          <img src="assets/products/ice-cream-bars.png" alt="Ice Cream Bars" style="width: 100%; max-width: 200px; margin: 0 auto var(--space-small);">
-          <h3>Novelties & Bars</h3>
-          <p>See which formats resonate by season and location</p>
+          <img src="assets/products/ez-seed-dog-spot.jpg" alt="Dog Spot Repair" style="width: 100%; max-width: 200px; margin: 0 auto var(--space-small);">
+          <h3>Specialty Solutions</h3>
+          <p>See which niche products resonate by season and pet ownership</p>
         </div>
 
         <div class="card text-center">
-          <img src="assets/products/limited-edition-tropical-twist.png" alt="Limited Edition" style="width: 100%; max-width: 200px; margin: 0 auto var(--space-small);">
-          <h3>Limited Editions</h3>
-          <p>Measure launch velocity and regional performance</p>
+          <img src="assets/products/tall-fescue-grass-seed.jpg" alt="O.M. Scott & Sons" style="width: 100%; max-width: 200px; margin: 0 auto var(--space-small);">
+          <h3>Heritage Quality</h3>
+          <p>Measure O.M. Scott & Sons premium line adoption and regional performance</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- M&M'S Case Study -->
-  <section class="bg-primary" style="background: linear-gradient(135deg, var(--color-primary) 0%, #1a3a6b 100%); color: var(--color-white); padding: var(--space-xl) 0;">
+  <section class="bg-primary" style="background: linear-gradient(135deg, var(--color-primary) 0%, #014d20 100%); color: var(--color-white); padding: var(--space-xl) 0;">
     <div class="container">
       <div class="section-header text-center">
         <h2 style="color: var(--color-white);">PROVEN RESULTS: M&M'S FUN CLUB</h2>
@@ -2221,9 +2220,9 @@
 
       <!-- Bottom CTA -->
       <div style="text-align: center; margin-top: var(--space-xl); padding: var(--space-large); background: rgba(68, 149, 210, 0.2); border-radius: 12px; border: 2px solid var(--color-secondary);">
-        <h3 style="color: var(--color-secondary); font-size: 28px; margin-bottom: var(--space-small);">Ready to Drive Similar Results for Hudsonville?</h3>
+        <h3 style="color: var(--color-secondary); font-size: 28px; margin-bottom: var(--space-small);">Ready to Drive Similar Results for Scotts?</h3>
         <p style="font-size: 16px; margin-bottom: var(--space-medium); opacity: 0.95;">
-          Transform your fans into a data-rich, revenue-driving loyalty community—just like M&M'S Fun Club.
+          Transform your homeowners into a data-rich, revenue-driving loyalty community—just like M&M'S Fun Club.
         </p>
         <a href="#contact" class="btn" style="display: inline-block; font-size: 18px; padding: 15px 40px;">Let's Talk Results</a>
       </div>
@@ -2234,10 +2233,10 @@
   <section id="contact" class="cta-section bg-cream">
     <div class="container">
       <h2>
-        READY TO BUILD A <span class="script-accent">Real</span> LOYALTY PROGRAM?
+        READY TO <span class="script-accent">Grow</span> A REAL LAWN LOYALTY PROGRAM?
       </h2>
       <p style="font-size: 20px; margin-bottom: var(--space-large); max-width: 600px; margin-left: auto; margin-right: auto;">
-        Let's talk about how Perk can turn your fans into your most valuable first-party data asset.
+        Let's talk about how Perk can turn your homeowners into your most valuable first-party data asset.
       </p>
       <a href="mailto:hello@perk.com" class="btn">Schedule a Demo</a>
       <a href="#data" class="btn btn-light" style="margin-left: var(--space-small);">Explore The Data</a>
@@ -2249,13 +2248,13 @@
     <div class="container">
       <div class="footer-content">
         <div>
-          <img src="assets/logos/hudsonville-logo-white.svg" alt="Hudsonville Ice Cream" style="width: 150px; margin-bottom: var(--space-small);">
-          <p>Premium ice cream made with real ingredients since 1926.</p>
+          <img src="assets/logos/scotts-logo-white.png" alt="Scotts Lawn Care" style="width: 150px; margin-bottom: var(--space-small);">
+          <p>America's lawn care leader since 1868. Helping homeowners achieve healthier, greener lawns.</p>
         </div>
 
         <div>
           <h4>Building the Future</h4>
-          <p>Perk's receipt-driven loyalty platform empowers brands like Hudsonville to own their audience, understand real purchase behavior, and drive measurable growth across every retail channel.</p>
+          <p>Perk's receipt-driven loyalty platform empowers brands like Scotts to own their audience, understand real purchase behavior, and drive measurable growth across every retail channel.</p>
         </div>
 
         <div>
@@ -2278,7 +2277,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; 2025 Hudsonville Ice Cream x Perk. Receipt-driven loyalty reimagined.</p>
+        <p>&copy; 2025 Scotts Lawn Care x Perk. Receipt-driven loyalty reimagined.</p>
       </div>
     </div>
   </footer>

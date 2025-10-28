@@ -1,35 +1,31 @@
-# Hudsonville Ice Cream - Loyalty Program Campaign Microsite
+# Scotts Lawn Care - Loyalty Program Campaign Microsite
 
-A campaign microsite replicating the Hudsonville Ice Cream brand identity for their loyalty program launch.
+A campaign microsite demonstrating the Scotts Lawn Care brand identity with Perk's receipt-driven loyalty platform.
 
 ---
 
 ## 📁 Project Structure
 
 ```
-Hudsonville/
+Scotts Lawn/
 ├── README.md                          # This file
-├── BRAND_GUIDE.md                     # Complete brand design system
-├── font-demo.html                     # Typography demonstration page
+├── SCOTTS_BRAND_GUIDE.md              # Scotts brand design system
+├── CONTENT_ADAPTATION_STRATEGY.md     # Transformation strategy
+├── TRANSFORMATION_SUMMARY.md          # Complete change log
+├── SCOTTS_ASSETS_INVENTORY.md         # Scotts asset catalog
+├── index.html                         # Main pitch site
 │
 ├── assets/
-│   ├── ASSETS_INVENTORY.md            # Asset catalog and usage guide
-│   │
 │   ├── logos/
-│   │   ├── hudsonville-logo-navy.jpg  # Primary logo (light backgrounds)
-│   │   └── hudsonville-logo-white.svg # Logo for dark backgrounds
+│   │   └── scotts-logo-white.png      # White logo for dark backgrounds
 │   │
 │   ├── products/
-│   │   ├── ice-cream-mackinac-island-fudge.png
-│   │   ├── ice-cream-bars.png
-│   │   ├── limited-edition-tropical-twist.png
-│   │   ├── new-flavors-mint-deer-traxx.png
-│   │   ├── extra-indulgent-pints.png
-│   │   └── little-debbie-collaboration.png
+│   │   ├── ez-seed-patch-repair.jpg
+│   │   ├── ez-seed-dog-spot.jpg
+│   │   └── tall-fescue-grass-seed.jpg
 │   │
 │   └── fonts/
-│       ├── FONTS_SETUP.md             # Font implementation guide
-│       └── Lesley.woff                # Script accent font
+│       └── Lesley.woff                # Legacy font file
 ```
 
 ---
@@ -37,23 +33,25 @@ Hudsonville/
 ## 🎨 Brand Identity
 
 ### Colors
-- **Primary Navy**: `#102250` - Main brand color
-- **Light Blue**: `#4495d2` - Hover states & accents
+- **Scotts Green (Primary)**: `#028733` - Main brand color
+- **Light Green**: `#10a34e` - Accents & gradients
+- **Light Blue**: `#4495d2` - Hover states & highlights
 - **White**: `#ffffff` - Backgrounds
 - **Black**: `#000000` - Body text
 
 ### Typography
-- **Headlines/CTAs**: Bebas Neue (via Google Fonts)
-- **Script Accent**: Lesley (self-hosted) - for emphasis words like "Real"
-- **Body Text**: System sans-serif stack
+- **Headlines**: Acumin Pro (via Adobe TypeKit) - Professional sans-serif
+- **Body**: Sofia Pro (via Adobe TypeKit) - Highly readable web font
+- **Accent**: Acumin Pro bold with Scotts green color
+- **TypeKit**: `https://use.typekit.net/dnv5ovg.css`
 
 ### Key Design Element
-Headlines use a **two-font approach**:
+Headlines use **bold green accent** for emphasis:
 ```html
-<h1>EXPERIENCE <span class="script-accent">Real</span> PREMIUM ICE CREAM</h1>
+<h1>EVERY <span class="script-accent">Lawn</span> EVERY RETAILER</h1>
 ```
-- Uppercase Bebas Neue for structure
-- Script Lesley font for emphasis words
+- Uppercase Acumin Pro for structure
+- Bold Acumin Pro with green color for emphasis words
 
 ---
 
@@ -68,15 +66,15 @@ Open `font-demo.html` in a browser to see:
 - Campaign layout examples
 
 ### 2. Review Brand Guide
-See [BRAND_GUIDE.md](BRAND_GUIDE.md) for:
-- Complete design system
-- CSS custom properties
-- Component styles
-- Spacing system
-- Implementation examples
+See [SCOTTS_BRAND_GUIDE.md](SCOTTS_BRAND_GUIDE.md) for:
+- Scotts color palette
+- Typography system
+- Product categories
+- Tone of voice
+- Adaptation notes
 
-### 3. Font Setup
-See [assets/fonts/FONTS_SETUP.md](assets/fonts/FONTS_SETUP.md) for:
+### 3. Review Transformation
+See [TRANSFORMATION_SUMMARY.md](TRANSFORMATION_SUMMARY.md) for:
 - Font loading instructions
 - @font-face declarations
 - Usage patterns
